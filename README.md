@@ -50,7 +50,7 @@ A Flutter mobile application that replicates core features of Hireflix for one-w
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/utsav-savani/projecttask
    cd projecttask
    ```
 
